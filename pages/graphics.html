@@ -14,7 +14,27 @@
     </head>
     <style>
         img{
-            width: 100%;
+            width: 50%;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding:50px;
+
+        }
+         @media (max-width: 600px) {
+                img{
+                width: 100%;
+                padding: 10px;
+                }
+                h2,p{
+                    width: 100% !important;
+                }
+            }
+        h2,p{
+            text-align: center;
+            width: 500px;
+            margin: auto;
         }
     </style>
     <body>
@@ -81,7 +101,7 @@
                 <h1>
                     Graphic Design
                 </h1>
-                <p>
+                <p style="text-align: left; width: 100%;">
                     Explore a selection of graphic design projects showcasing
                     work I have created for various clients and companies. My
                     expertise includes Adobe Photoshop, Adobe Illustrator, Adobe
@@ -99,13 +119,31 @@
             </div>
         </section>
         
-            <img src="img/Christmas_post_v5.gif">
-            <img src="img/hiring.gif" style="width: 50%; margin: auto; display: flex; justify-content: center; align-items: center;">
+<div>                <img src="img/Christmas_post_v5.gif">
+
+</div>          
+      <div class"work-content">
+                            <img src="img/hiring.gif" style="width: 50%; margin: auto; display: flex; justify-content: center; align-items: center;">
+
+            </div>
             <img src="img/miles.gif" style="width: 50%; margin: auto; display: flex; justify-content: center; align-items: center;">
-        <img src="img/1795517862426.jpg">
+            <div class="work-content">
+            <h2> Staging Design for CHIC event in Excel.</h2>
+            <p>                The design was created in Photoshop and exported as a PDF. The main breif was to have the designs be linked as one as you move along. It was also so it was eye catching so people would scan the QR code to increase sign up on the website.
+</p>
+                        <img src="img/1795517862426.jpg">
+
+        <h2>Staging design for lightbox. </h2>
+        <p>The design was done in Illustrator. This was for an award Ceremony. The main design was a backdrop while the other 2 screens showed the Presentations.</p>
         <img src="img/staging design.jpg">
+        <h2>Tropy designs for Obsequio Excellence Awards.</h2>
+             <p>The design was done in Photoshop before being sent to the manufacturer of the trophies.</p>
         <img src="img/trophy.jpg">
+
+        <h2> Printed Brochures.</h2><br> <p>The Brochures were designed in Canva then exported as a High Defintion PDF to send to the Printers.</p>
         <img src="img/brochure.jpg">
+        </div>
+
         <div class="graphic-grid">
              <video controls autoplay loop muted
                 src="../Videos/hadean_verticals_reel.mp4"></video>
